@@ -1,7 +1,7 @@
 {
   "version": "c1.0-s17",
   "product": "imx",
-  "url": "https://rfanfant.github.io/internet-monitor-updates/bench/imx/internetmonitor-c1.0-s17-missing.bin",
+  "url": "https://rfanfant.github.io/internet-monitor-updates/bench/imx/internetmonitor-c1.0-s17.bin",
   "sha256": "2f5a94820628852ecd6bbd25d70678018c29ba367b3fbe70315db327bde64022",
   "size": 1365312,
   "env": "xiao_consumer_bench",
