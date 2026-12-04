@@ -1,9 +1,9 @@
 {
-  "version": "c1.0-s19 (2026-12-04)",
+  "version": "c1.0-s20 (2026-12-04)",
   "product": "imx",
-  "url": "https://rfanfant.github.io/internet-monitor-updates/imx/internetmonitor-c1.0-s19.bin",
-  "sha256": "0b0712b8508c5ef952c2686e4993a751b10b49cdedf6ea645993b622434578e5",
-  "size": 1342848,
+  "url": "https://rfanfant.github.io/internet-monitor-updates/imx/internetmonitor-c1.0-s20.bin",
+  "sha256": "cf7abe8876405b5a9c7c5818b77e3fd7388b38e8576f797e11e7b2fad414f2a7",
+  "size": 1343808,
   "env": "xiao_consumer",
-  "built": "2026-12-04T08:16:46"
+  "built": "2026-12-04T09:25:13"
 }

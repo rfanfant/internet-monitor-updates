@@ -1,9 +1,9 @@
 {
-  "version": "c1.0-s19 (2026-12-04)",
+  "version": "c1.0-s20 (2026-12-04)",
   "product": "imc",
-  "url": "https://rfanfant.github.io/internet-monitor-updates/imc/internetmonitor-c1.0-s19.bin",
-  "sha256": "5cc15aac7386c3999a3ff8bbc7824daf56fb8e2e9da631d265e9f121500a8069",
-  "size": 1351968,
+  "url": "https://rfanfant.github.io/internet-monitor-updates/imc/internetmonitor-c1.0-s20.bin",
+  "sha256": "cb32cef6be77676db5aac48116314e5a67a129ba66324fa69138230916347f17",
+  "size": 1352944,
   "env": "yd_consumer",
-  "built": "2026-12-04T08:20:05"
+  "built": "2026-12-04T09:20:24"
 }
