@@ -1,0 +1,9 @@
+{
+  "version": "c1.0-s22 (2026-12-20)",
+  "product": "imc",
+  "url": "https://rfanfant.github.io/internet-monitor-updates/bench/imc/internetmonitor-c1.0-s22.bin",
+  "sha256": "b1e5926309ffc3ea4b1f1bf188756918944853d8cc26a09052dbce4655e27261",
+  "size": 1401376,
+  "env": "yd_consumer_bench",
+  "built": "2026-12-20"
+}
